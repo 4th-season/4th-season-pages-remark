@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="article-id" content="REMARK-NAS-028">
+<meta name="description" content="명목은 현재 가격의 숫자이고 실질은 물가 영향을 걷어낸 구매력과 물량입니다. 월급 3%·물가 4% 사례로 실질임금, 실질금리, 명목·실질 GDP와 GDP 디플레이터를 쉽게 설명합니다.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="4th Season · Re:Mark 쉬운 경제 사전">
+<meta property="og:title" content="명목과 실질 - 월급이 3% 올랐는데 왜 더 가난해질 수 있을까?">
+<meta property="og:description" content="월급·금리·GDP의 숫자에서 물가 영향을 걷어내면 무엇이 달라지는지 명목과 실질로 읽습니다.">
+<meta property="og:url" content="https://4th-season.com/nominal-real">
+<meta property="og:image" content="https://4th-season.com/assets/remark/nominal-real-cover.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="336">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="명목과 실질 - 월급이 3% 올랐는데 왜 더 가난해질 수 있을까?">
+<meta name="twitter:description" content="통장 숫자와 실제 구매력, 명목 GDP와 실질 GDP의 차이를 생활 숫자로 읽습니다.">
+<meta name="twitter:image" content="https://4th-season.com/assets/remark/nominal-real-cover.webp">
+<link rel="canonical" href="https://4th-season.com/nominal-real">
+<title>명목과 실질 - 월급이 3% 올랐는데 왜 더 가난해질 수 있을까? | 쉬운 경제 사전</title>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org","@type":"Article",
+ "headline":"[쉬운 경제 사전] 명목과 실질 - 월급이 3% 올랐는데 왜 더 가난해질 수 있을까?",
+ "description":"명목은 현재 가격의 숫자이고 실질은 물가 영향을 걷어낸 구매력과 물량입니다. 월급 3%·물가 4% 사례로 실질임금, 실질금리, 명목·실질 GDP와 GDP 디플레이터를 쉽게 설명합니다.",
+ "inLanguage":"ko-KR","mainEntityOfPage":"https://4th-season.com/nominal-real","image":"https://4th-season.com/assets/remark/nominal-real-cover.webp",
+ "author":{"@type":"Person","name":"@pencilgon"},
+ "publisher":{"@type":"Organization","name":"4th Season"},
+ "datePublished":"2026-10-08","dateModified":"2026-10-08"
+}
+</script>
+<style>
+:root{--deep:#74331F;--primary:#C96A3D;--mid:#A94F2D;--soft:#FFF1E8;--gold:#D4A23D;--gold-soft:#FFF6D9;--paper:#FBF7F3;--text:#2F3032;--muted:#6E6965;--line:#E6D7CE;--green:#3E6C5B;--green-soft:#EEF7F2}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Malgun Gothic",Arial,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit;text-decoration:none}img{max-width:100%;height:auto}.wrap{max-width:930px;margin:0 auto;padding:0 20px}
+.hero{padding:60px 0 44px;background:var(--deep);color:#fff}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;color:#F3C96C}
+h1{font-size:clamp(31px,5vw,51px);line-height:1.18;margin:14px 0 20px}.lead{max-width:845px;font-size:18px;line-height:1.9;color:var(--soft)}
+.route{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px;font-size:13px;color:#F3D7C8}.route span,.route a{padding:6px 9px;border:1px solid rgba(255,255,255,.18);border-radius:999px}
+main{padding:38px 0 78px}p{line-height:1.95;margin:13px 0}h2{margin:58px 0 18px;color:var(--deep);font-size:28px;line-height:1.35}h3{margin:30px 0 12px;color:var(--mid);font-size:19px;line-height:1.5}
+.cover-card{display:flex;align-items:center;gap:15px;max-width:520px;padding:12px 14px;border:1px solid var(--line);border-radius:15px;background:#fff}
+.cover-card img{width:165px;max-width:42%;border-radius:10px}.cover-card b{display:block;color:var(--deep);margin-bottom:5px}.cover-card span{font-size:13px;color:var(--muted)}
+.scene{margin:28px 0;padding:23px 24px;border-left:5px solid var(--primary);border-radius:13px;background:var(--soft)}.scene p:last-child{margin-bottom:0}
+.pull{margin:24px 0;padding:21px 23px;background:#fff;border:1px solid var(--line);border-radius:14px;font-size:17px;line-height:1.85;color:var(--deep)}
+.compare{overflow-x:auto;margin:22px 0}table{width:100%;border-collapse:collapse;background:#fff;font-size:15px}th,td{padding:13px 14px;border:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.7}th{background:var(--soft);color:var(--deep)}
+.formula-board{margin:25px 0;padding:22px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.formula-row{display:grid;grid-template-columns:1fr 54px 1fr 54px 1fr;align-items:center;gap:8px}
+.formula-node{padding:18px 12px;border-radius:13px;background:var(--soft);text-align:center}.formula-node strong{display:block;color:var(--deep);font-size:27px}.formula-node span{font-size:13px;color:var(--muted)}
+.formula-op{text-align:center;color:var(--gold);font-size:25px;font-weight:900}.formula-caption{margin-top:13px;padding:13px 15px;border-radius:11px;background:var(--gold-soft);font-size:14px;line-height:1.7}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}.info-card{padding:18px;border:1px solid var(--line);border-radius:14px;background:#fff;min-height:132px}.info-card .num{display:block;margin-bottom:7px;color:var(--primary);font-size:27px;font-weight:900}.info-card b{display:block;color:var(--deep);margin-bottom:6px}.info-card p{margin:0;font-size:14px;line-height:1.7;color:var(--muted)}
+.flowline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:24px 0}.flowline .step{position:relative;padding:18px 15px;border-radius:14px;border:1px solid var(--line);background:#fff;text-align:center}.flowline .step:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:22px;font-weight:900;z-index:2}.flowline b{display:block;color:var(--deep);margin-bottom:7px}.flowline span{font-size:13px;line-height:1.6;color:var(--muted)}
+.two-lens{display:grid;grid-template-columns:1fr 54px 1fr;align-items:stretch;gap:10px;margin:24px 0}.lens{padding:20px;border-radius:16px;border:1px solid var(--line);background:#fff}.lens strong{display:block;color:var(--deep);font-size:18px;margin-bottom:8px}.lens ul{margin:0;padding-left:18px;color:var(--muted);line-height:1.85;font-size:14px}.lens-mid{display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:29px;font-weight:900}
+.bar-compare{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end;margin:25px 0;padding:20px;border:1px solid var(--line);border-radius:16px;background:#fff}.bar-item{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:180px}.bar-item i{display:block;width:58%;border-radius:9px 9px 3px 3px;background:var(--primary)}.bar-item b{margin-top:8px;color:var(--deep)}.bar-item span{font-size:12px;color:var(--muted);text-align:center}
+.stack-visual{display:grid;gap:9px;margin:24px 0}.stack-layer{padding:16px 18px;border:1px solid var(--line);border-radius:13px;background:#fff}.stack-layer strong{display:inline-block;min-width:150px;color:var(--deep)}.stack-layer span{color:var(--muted);font-size:14px}
+.note{margin:22px 0;padding:18px 20px;border:1px solid #BED8CD;border-radius:13px;background:var(--green-soft);line-height:1.85}.note strong{color:var(--green)}
+.remark-linkmap{margin:46px 0 10px;padding:16px 17px;border:1px solid var(--line);border-radius:14px;background:#fff}.remark-linkmap__top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.remark-linkmap__top h3{margin:0!important;font-size:19px!important}.remark-linkmap__route{display:flex;gap:6px;flex-wrap:wrap}.remark-linkmap__route a{padding:6px 9px;border-radius:999px;background:var(--soft);color:var(--mid);font-size:12px;font-weight:800}.remark-linkmap__related{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.remark-linkmap__related a{display:block;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#FFFDFC}.remark-linkmap__related b{display:block;color:var(--deep);font-size:14px;margin-bottom:3px}.remark-linkmap__related span{color:var(--muted);font-size:12px}
+.sources{margin-top:58px;padding-top:23px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}footer{padding:28px 20px;text-align:center;background:var(--deep);color:var(--soft);font-size:13px}
+@media(max-width:700px){.info-grid,.flowline,.bar-compare{grid-template-columns:1fr}.flowline .step:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-25px;transform:translateX(-50%)}.formula-row{grid-template-columns:1fr}.formula-op{transform:rotate(90deg)}.two-lens{grid-template-columns:1fr}.lens-mid{transform:rotate(90deg);height:28px}.bar-item{height:125px}.remark-linkmap__top{align-items:flex-start;flex-direction:column}.remark-linkmap__related{grid-template-columns:1fr}}
+</style>
+<link id="s4-article-nav-css" rel="stylesheet" href="/assets/common/article-nav.css?v=20260928v1">
+<link id="s4-stdict-search-css" rel="stylesheet" href="/assets/common/stdict-search.css?v=20260927v1">
+</head>
+<body data-article-id="REMARK-NAS-028" data-editorial="LONGFORM-V2-VISUAL">
+<div id="s4-stdict-search" class="s4-dict-search" data-endpoint="/api/stdict" aria-label="표준국어대사전 검색">
+<form class="s4-dict-form" role="search" autocomplete="off">
+<span class="s4-dict-badge">사전</span>
+<label class="s4-dict-sr" for="s4-dict-input">표준국어대사전 검색어</label>
+<input id="s4-dict-input" class="s4-dict-input" type="search" inputmode="search" maxlength="80" placeholder="표준국어대사전" aria-label="표준국어대사전 검색">
+<button class="s4-dict-submit" type="submit" aria-label="사전 검색">⌕</button>
+</form>
+<div class="s4-dict-panel" hidden aria-live="polite"></div>
+</div>
+<nav id="fs-common-menu" class="fs-common-menu" data-sitejob-marker="GLOBAL_ARTICLE_NAV_V2" aria-label="개별 글 공통 메뉴"><div class="fsn-inner"><a class="fsn-exit" href="/world/remark/national-economy/">← 상위 지도</a><a class="fsn-brand" href="/">4TH SEASON</a><a class="fsn-domain" href="/learn/">LEARN</a><a class="fsn-domain" href="/world/">WORLD</a><a class="fsn-domain" href="/life/">LIFE</a><a class="fsn-domain insite" href="/insite/">In:Site</a><a class="fsn-series" href="/world/remark/">Re:Mark</a><a class="fsn-map" href="/sitemap/">한눈에 보기</a></div></nav>
+
+<section class="hero"><div class="wrap">
+<div class="eyebrow">RE:MARK · NAS-028 · NOMINAL & REAL · LONGFORM</div>
+<h1>[쉬운 경제 사전] 명목과 실질 - 월급이 3% 올랐는데 왜 더 가난해질 수 있을까?</h1>
+<p class="lead">월급이 300만원에서 309만원으로 3% 올랐다고 해봅시다. 숫자만 보면 분명 소득이 늘었습니다. 그런데 같은 기간 생활비가 평균 4% 올랐다면, 예전과 같은 장바구니를 사는 데 필요한 돈은 312만원이 됩니다. <strong>통장에 찍힌 숫자는 커졌지만 그 돈으로 살 수 있는 양은 오히려 줄 수 있습니다.</strong> 이때 309만원은 명목값이고, 물가 변화를 걷어내어 비교한 구매력이 실질값입니다.</p>
+<div class="route"><a href="/world/remark/">Re:Mark</a><a href="/world/remark/national-economy/">나라경제</a><a href="/price-level">물가</a><a href="/inflation">인플레이션</a><span>명목과 실질</span></div>
+</div></section>
+
+<main><div class="wrap">
+<div class="cover-card"><img src="/assets/remark/nominal-real-cover.webp" alt="명목 숫자에서 물가 영향을 제거해 실질 구매력을 확인하는 과정을 표현한 대표 이미지"><div><b>명목과 실질</b><span>월급 · 구매력 · 금리 · GDP · 물가조정 · 디플레이터</span></div></div>
+
+<section class="scene">
+<strong>월급 3% 인상, 물가 4% 상승</strong>
+<p>작년 월급이 300만원이었고 올해 309만원이 되었다고 가정하겠습니다. 회사가 말하는 임금 인상률은 3%입니다. 이것은 실제 통장에 찍히는 원화금액의 변화이므로 명목임금의 증가입니다.</p>
+<p>하지만 작년 한 달 생활바구니가 300만원이었는데 올해 같은 바구니가 312만원이라면, 월급 309만원으로는 예전과 같은 양을 살 수 없습니다. 생활바구니 가격이 4% 올랐기 때문입니다.</p>
+<p>이 장면에서 중요한 질문은 “돈이 몇 원 늘었나?”와 “그 돈으로 무엇을 얼마나 살 수 있나?”를 따로 묻는 것입니다. 경제통계의 <strong>명목과 실질</strong>은 바로 이 두 질문을 분리하는 방법입니다.</p>
+</section>
+
+<div class="formula-board" aria-label="월급 3% 인상과 물가 4% 상승의 실질 구매력 계산">
+  <div class="formula-row">
+    <div class="formula-node"><span>작년 월급</span><strong>300만원</strong></div>
+    <div class="formula-op">×</div>
+    <div class="formula-node"><span>명목임금 +3%</span><strong>309만원</strong></div>
+    <div class="formula-op">÷</div>
+    <div class="formula-node"><span>물가 1.04</span><strong>≈ 297.1만원</strong></div>
+  </div>
+  <div class="formula-caption"><b>같은 작년 가격으로 환산한 구매력</b>은 약 297.1만원입니다. 명목임금은 3% 늘었지만 실질구매력은 약 1% 줄어든 셈입니다.</div>
+</div>
+
+<h2>명목은 ‘현재 가격의 숫자’, 실질은 ‘가격변화를 걷어낸 양’이다</h2>
+<p>명목값은 그 시점의 실제 가격과 화폐단위로 표시한 숫자입니다. 월급 309만원, 예금금리 5%, 올해 GDP 3,000조원처럼 우리가 뉴스와 계약서에서 바로 보는 값입니다.</p>
+<p>실질값은 가격수준이 변한 영향을 제거하여 서로 다른 시점의 양이나 구매력을 비교하기 쉽게 만든 값입니다. 물가가 오른 뒤의 309만원과 물가가 오르기 전의 300만원을 단순히 숫자만 비교하면 구매력 변화를 놓치므로, 같은 가격기준으로 다시 바꾸어 보는 것입니다.</p>
+<div class="two-lens" aria-label="명목과 실질의 질문 차이">
+  <div class="lens"><strong>명목이 묻는 것</strong><ul><li>지금 몇 원인가?</li><li>계약서에 적힌 금리는 몇 %인가?</li><li>현재 가격으로 경제규모는 얼마인가?</li></ul></div>
+  <div class="lens-mid">↔</div>
+  <div class="lens"><strong>실질이 묻는 것</strong><ul><li>구매력은 실제로 얼마나 변했나?</li><li>물가를 빼고 이자수익은 얼마나 남나?</li><li>가격효과를 빼고 생산량은 얼마나 늘었나?</li></ul></div>
+</div>
+
+<h3>명목이 가짜이고 실질이 진짜라는 뜻은 아니다</h3>
+<p>‘실질’이라는 말 때문에 실질값만 진짜이고 명목값은 허상처럼 들릴 수 있지만 그렇지 않습니다. 두 값은 서로 다른 질문에 답합니다.</p>
+<p>월급을 실제로 지급할 때는 명목금액이 중요하고, 세금·대출원금·계약금액도 명목화폐 단위로 약정됩니다. 반면 생활수준이 나아졌는지, 생산이 실제로 늘었는지, 저축의 구매력이 커졌는지를 비교할 때는 실질값이 필요합니다.</p>
+
+<div class="note"><strong>같은 10만원도 시점에 따라 힘이 다릅니다.</strong><br>작년 10만원으로 장바구니 10개를 샀는데 올해 같은 10만원으로 9.6개만 살 수 있다면 화폐 숫자는 같아도 구매력은 줄었습니다. 실질화는 서로 다른 시점의 돈을 같은 가격자에 올려놓는 작업입니다.</div>
+<h2>실질값은 ‘명목에서 물가를 빼는 것’보다 조금 더 정확한 계산이다</h2>
+<p>뉴스에서는 이해를 쉽게 하려고 “명목 증가율에서 물가상승률을 빼면 실질 증가율”이라고 자주 설명합니다. 증가율이 크지 않을 때는 좋은 근사치입니다.</p>
+<p>그러나 정확한 계산은 비율로 나누어야 합니다. 월급이 3% 오르고 물가가 4% 올랐다면 실질임금 증가율은 단순히 -1%라고 쓰기보다 <strong>1.03 ÷ 1.04 - 1</strong>로 계산합니다. 결과는 약 -0.96%입니다.</p>
+<div class="compare"><table aria-label="명목과 실질 계산의 근사와 정확식">
+<tr><th>방법</th><th>계산</th><th>결과</th><th>언제 쓰기 좋은가</th></tr>
+<tr><td>빠른 근사</td><td>3% - 4%</td><td>약 -1%</td><td>뉴스를 빠르게 읽을 때</td></tr>
+<tr><td>정확한 비율</td><td>1.03 ÷ 1.04 - 1</td><td>약 -0.96%</td><td>정확한 구매력 비교가 필요할 때</td></tr>
+</table></div>
+
+<h3>물가가 높을수록 단순 뺄셈과 정확식의 차이가 커질 수 있다</h3>
+<p>예를 들어 명목소득이 20% 늘고 물가가 15% 올랐다고 해봅시다. 단순 뺄셈은 실질 증가율을 5%라고 보여주지만 정확식은 1.20÷1.15-1, 약 4.35%입니다. 차이는 작아 보일 수 있지만 고물가 시기나 장기간 누적수익률을 비교할 때는 무시하기 어려워집니다.</p>
+<p>또한 여러 해를 비교할 때는 매년의 명목 증가율에서 물가를 한 번씩 빼서 더하는 것보다, 각 해의 지수와 금액을 같은 기준연도 가격으로 환산하는 편이 정확합니다. 실질화의 핵심은 단순한 감산이 아니라 ‘같은 가격기준으로 다시 측정’하는 데 있습니다.</p>
+<p>명목상승률과 물가상승률이 모두 작은 범위라면 차이가 거의 없지만, 높은 인플레이션이나 큰 가격변동을 다룰 때는 단순 뺄셈의 오차가 커집니다. 경제기사에서는 근사식으로 방향을 읽고, 계산이나 분석에서는 정확한 비율을 쓰는 편이 안전합니다.</p>
+
+<h2>무엇을 실질로 바꾸느냐에 따라 ‘빼야 할 물가’가 달라진다</h2>
+<p>명목을 실질로 바꾼다는 원리는 같지만, 모든 경제지표를 소비자물가지수 하나로 나누는 것은 아닙니다. 비교하려는 대상에 맞는 가격지표가 필요합니다.</p>
+<div class="info-grid" aria-label="실질화를 위한 가격지표">
+  <div class="info-card"><span class="num">임금</span><b>생활 구매력</b><p>가계가 사는 상품·서비스 가격과 비교할 때 CPI를 활용하는 경우가 많습니다.</p></div>
+  <div class="info-card"><span class="num">금리</span><b>돈의 구매력</b><p>명목금리와 인플레이션율을 비교해 실질금리를 봅니다.</p></div>
+  <div class="info-card"><span class="num">GDP</span><b>생산량</b><p>GDP 디플레이터와 연쇄가중 실질계열을 이용해 가격효과를 제거합니다.</p></div>
+</div>
+
+<h3>실질임금은 ‘같은 월급으로 살 수 있는 양’을 보기 위한 조정이다</h3>
+<p>명목임금이 오르지 않아도 물가가 내리면 실질구매력이 커질 수 있고, 반대로 명목임금이 크게 올라도 물가가 더 빠르게 오르면 실질구매력은 줄 수 있습니다. 그래서 임금협상이나 생활수준을 평가할 때 ‘몇 만원 올랐다’는 금액만 보면 방향을 잘못 읽을 수 있습니다.</p>
+<p>예를 들어 월급이 300만원에서 315만원으로 5% 올랐는데 물가가 7% 올랐다면 통장금액은 15만원 늘었지만 정확한 실질증가율은 1.05÷1.07-1, 약 -1.87%입니다. 반대로 월급이 3%만 올라도 물가가 1%라면 실질구매력은 약 1.98% 늘어납니다.</p>
+<p>월급의 생활 구매력을 비교하려면 소비자가 실제로 마주하는 물가와 연결해야 합니다. 그래서 명목임금 증가율이 소비자물가 상승률보다 낮으면 실질임금의 구매력이 줄었다고 해석할 수 있습니다.</p>
+<p>다만 개인의 소비바구니는 공식 CPI와 다를 수 있으므로, NAS-027에서 본 체감물가와 개인 구매력은 완전히 일치하지 않을 수 있습니다. 공식 실질임금은 공통된 물가지표를 사용한 비교이고, 개인의 체감구매력은 자신의 지출구조에 따라 달라집니다.</p>
+
+<h3>GDP는 CPI로 나눠서 실질 GDP를 만드는 것이 아니다</h3>
+<p>CPI는 가계가 소비하는 대표 상품과 서비스의 가격변화를 측정합니다. GDP에는 가계소비뿐 아니라 기업의 설비투자, 정부가 구입한 재화와 서비스, 수출입과 관련된 가격변화까지 폭넓게 들어갑니다. 측정범위가 다르기 때문에 GDP를 실질화할 때 CPI 하나를 그대로 적용하면 생산구조의 가격변화를 제대로 반영하기 어렵습니다.</p>
+<p>한국은행 국민계정은 품목별 가격과 물량 정보를 이용해 실질계열을 작성하며, 현재는 연쇄가중방식을 사용합니다. 기준연도의 한 가격구조를 오랫동안 고정하기보다 매년 바뀌는 상대가격과 경제구조를 더 잘 반영하려는 방식입니다. 독자가 기억해야 할 핵심은 계산기법 이름보다 ‘GDP의 실질화는 소비자 장바구니 물가를 단순히 빼는 작업이 아니다’라는 점입니다.</p>
+<p>GDP는 한 나라 안에서 생산된 다양한 최종재화와 서비스의 부가가치를 합친 지표입니다. 가계가 소비하는 품목만 보는 CPI와 범위가 다릅니다.</p>
+<p>한국은행은 명목 GDP에는 가격과 물량 변화가 함께 들어 있고, 실질 GDP는 가격변화를 제거해 생산물량의 변화를 측정한다고 설명합니다. GDP 디플레이터는 명목 GDP와 실질 GDP의 관계에서 얻는 포괄적 가격지표입니다.</p>
+
+<h2>월급 3% 인상과 물가 4% 상승을 생활 장면으로 다시 계산해 보자</h2>
+<p>같은 계산을 가계의 월 예산으로 넓혀보면 차이가 더 분명해집니다. 작년 월급 300만원에서 주거 90만원, 식비 60만원, 교통·통신 30만원, 교육·의료 30만원, 저축과 여가 90만원을 썼다고 합시다. 올해 모든 항목이 똑같이 4% 오르는 것은 아니지만 평균적으로 같은 생활수준을 유지하는 데 312만원이 든다면 309만원 월급으로는 3만원이 부족합니다.</p>
+<p>가계는 이 부족분을 저축을 줄이거나, 외식을 줄이거나, 더 싼 상품으로 바꾸거나, 카드지출을 늘리는 방식으로 메울 수 있습니다. 그래서 실질소득 감소는 통장에서 바로 ‘-1%’라고 표시되는 것이 아니라 소비구성의 조정과 생활의 불편으로 나타나는 경우가 많습니다.</p>
+<p>작년 월급 300만원으로 생활바구니 300만원어치를 샀다면 구매력은 ‘바구니 1개’였습니다. 올해 월급이 309만원이 되었지만 같은 바구니가 312만원이라면 구매력은 약 0.990개의 바구니가 됩니다.</p>
+<div class="bar-compare" aria-label="명목월급과 생활바구니 가격 비교">
+  <div class="bar-item"><i style="height:78%"></i><b>작년 월급</b><span>300만원 · 바구니 1개</span></div>
+  <div class="bar-item"><i style="height:80%"></i><b>올해 월급</b><span>309만원 · 명목 +3%</span></div>
+  <div class="bar-item"><i style="height:83%"></i><b>올해 바구니</b><span>312만원 · 물가 +4%</span></div>
+</div>
+<p>통장 숫자는 9만원 늘었지만 같은 생활수준을 유지하려면 12만원이 더 필요해졌습니다. 이처럼 명목임금이 오르는 것과 실질구매력이 오르는 것은 다른 문제입니다.</p>
+
+<h3>명목임금이 물가보다 더 많이 오르면 구매력은 커질 수 있다</h3>
+<p>여기서 중요한 것은 물가 전체의 평균뿐 아니라 소득이 언제 조정되는가입니다. 물가는 매달 오르는데 임금은 연 1회 조정된다면 연말에 명목임금이 따라잡더라도 연중에는 구매력 압박을 먼저 겪을 수 있습니다. 반대로 성과급처럼 일시적인 소득증가가 있어도 기본급이 그대로라면 장기 구매력의 개선으로 보기 어렵습니다.</p>
+<p>반대로 월급이 5% 오르고 물가가 2% 올랐다면 실질구매력은 대략 3% 가까이 늘어납니다. 중요한 것은 월급이 올랐느냐가 아니라 <strong>물가와 비교했을 때 얼마나 더 올랐느냐</strong>입니다.</p>
+
+<h2>금리 5%도 물가를 빼고 보면 다른 숫자가 된다</h2>
+<p>예금금리가 연 5%라고 합시다. 100만원을 넣어 1년 뒤 105만원을 받으면 명목수익률은 5%입니다. 그런데 같은 기간 물가가 4% 올랐다면 돈의 구매력은 약 1% 정도만 증가한 셈입니다.</p>
+<p>한국은행은 명목금리는 돈의 가치변동을 고려하지 않은 표시이자율이고, 실질금리는 명목금리에서 물가상승의 영향을 제거해 보는 금리라고 설명합니다. 쉬운 근사로는 ‘명목금리 - 물가상승률’로 읽을 수 있습니다.</p>
+<div class="formula-board" aria-label="명목금리와 실질금리 예시">
+  <div class="formula-row">
+    <div class="formula-node"><span>명목금리</span><strong>5%</strong></div>
+    <div class="formula-op">−</div>
+    <div class="formula-node"><span>물가상승</span><strong>4%</strong></div>
+    <div class="formula-op">≈</div>
+    <div class="formula-node"><span>실질금리</span><strong>약 1%</strong></div>
+  </div>
+  <div class="formula-caption">정확한 실질수익률은 (1.05 ÷ 1.04) - 1 ≈ 0.96%입니다. 낮은 비율에서는 단순 뺄셈이 좋은 근사입니다.</div>
+</div>
+
+<h3>미래의 실질금리는 ‘예상 인플레이션’을 사용하기도 한다</h3>
+<p>가령 1년 만기 예금의 명목금리가 4%이고 사람들이 앞으로 1년 물가가 2% 오를 것으로 예상한다면 사전적 실질금리는 대략 2%입니다. 그런데 실제 물가가 5% 올랐다면 사후적으로 확인되는 실질수익률은 약 -1%가 됩니다. 투자 결정을 할 때 기대했던 구매력과 실제로 얻은 구매력이 달라질 수 있다는 뜻입니다.</p>
+<p>채권시장과 통화정책 분석에서 실질금리가 중요한 이유도 여기에 있습니다. 명목금리가 그대로여도 기대인플레이션이 낮아지면 실질금리는 높아질 수 있고, 반대로 명목금리가 올라도 기대인플레이션이 더 크게 오르면 실질금리는 낮아질 수 있습니다.</p>
+<p>예금을 넣는 오늘은 1년 뒤 실제 물가상승률을 아직 모릅니다. 그래서 의사결정 시점의 실질금리는 보통 기대인플레이션을 고려한 사전적 실질금리로 생각합니다. 1년이 지난 뒤 실제 물가가 확인되면 사후적 실질금리를 계산할 수 있습니다.</p>
+<p>이 차이를 알면 중앙은행이나 금융시장이 ‘실질금리’를 말할 때 어떤 인플레이션을 사용했는지도 함께 확인해야 한다는 점이 보입니다.</p>
+
+<h2>명목 GDP가 늘었다고 생산량도 그만큼 늘었다고 말할 수 없다</h2>
+<p>올해 국내에서 생산된 물건과 서비스의 가격이 전반적으로 오르면 생산량이 그대로여도 명목 GDP는 커질 수 있습니다. 명목 GDP는 현재 가격으로 계산하므로 가격과 물량 변화가 함께 들어갑니다.</p>
+<p>반면 실질 GDP는 가격효과를 제거해 생산활동의 물량 변화를 보려는 지표입니다. 그래서 경제성장률은 원칙적으로 실질 GDP의 변화를 기준으로 계산합니다.</p>
+<div class="flowline" aria-label="명목 GDP에서 실질 GDP와 디플레이터를 구분하는 흐름">
+  <div class="step"><b>생산량</b><span>실제로 만든 재화·서비스의 양</span></div>
+  <div class="step"><b>현재 가격</b><span>그 시점의 시장가격</span></div>
+  <div class="step"><b>명목 GDP</b><span>가격 × 물량 효과가 함께 반영</span></div>
+  <div class="step"><b>실질 GDP</b><span>가격효과를 걷어내 생산량 변화 확인</span></div>
+</div>
+
+<h3>GDP 디플레이터는 명목 GDP와 실질 GDP 사이의 가격층을 보여준다</h3>
+<p>예를 들어 명목 GDP가 8% 늘었는데 실질 GDP가 3% 늘었다면 두 성장률의 차이를 모두 단순히 ‘소비자물가 5%’라고 부를 수는 없습니다. GDP 디플레이터에는 소비뿐 아니라 투자재·정부서비스·수출입 가격과 경제구조 변화가 반영되기 때문입니다.</p>
+<p>특히 수출가격이 크게 오르는 해에는 국내 소비자물가가 비교적 안정적이어도 명목 GDP와 실질 GDP의 차이가 커질 수 있습니다. 한국은행이 국민계정 설명에서 GDP 디플레이터를 종합적인 가격지표로 보면서도 소비자물가와 동일시하지 않는 이유입니다.</p>
+<p>KOSIS와 한국은행은 GDP 디플레이터를 명목 GDP를 실질 GDP로 나누어 100을 곱한 값으로 설명합니다. 명목 GDP가 가격과 물량을 모두 담고 실질 GDP가 물량의 변화를 중심으로 보므로, 둘의 차이는 경제 전체의 가격변화와 연결됩니다.</p>
+<p>다만 GDP 디플레이터는 소비자물가지수와 같은 지표가 아닙니다. 수출·투자·정부지출 등 국내 생산의 더 넓은 범위를 포함하므로, 소비자가 느끼는 생활물가와 움직임이 다를 수 있습니다.</p>
+
+<h3>경제규모를 볼 때는 명목 GDP도 필요하다</h3>
+<p>국가의 세수 기반, 기업 매출규모, 정부부채의 GDP 대비 비율처럼 현재 화폐금액과 연결되는 문제에서는 명목 GDP가 중요한 분모가 됩니다. 국제비교에서도 시장환율로 환산한 명목 GDP는 국가의 시장규모를 보는 데 자주 쓰입니다.</p>
+<p>반면 ‘작년보다 생산이 얼마나 늘었나’를 보려면 실질 GDP가 맞습니다. 같은 GDP라는 단어를 쓰더라도 목적에 따라 명목과 실질 중 어느 쪽이 적합한지가 달라집니다.</p>
+<p>실질 GDP가 경제성장률을 읽는 데 중요하다고 해서 명목 GDP가 불필요한 것은 아닙니다. 한국은행은 경제규모, 경제구조, 1인당 국민소득 같은 금액 규모를 파악할 때 명목 GDP가 주로 이용된다고 설명합니다.</p>
+<p>“경제가 얼마나 큰가”와 “생산량이 얼마나 늘었나”는 다른 질문이므로 명목과 실질을 함께 봐야 합니다.</p>
+
+<h2>투자수익률도 숫자가 올랐는지보다 구매력이 늘었는지가 중요할 수 있다</h2>
+<p>20년처럼 긴 기간에서는 이 차이가 더 커집니다. 매년 명목수익률이 양수여도 물가보다 낮은 수익이 오래 이어지면 계좌잔액은 늘지만 살 수 있는 재화와 서비스의 양은 기대만큼 늘지 않을 수 있습니다. 은퇴자금 목표를 ‘10억원’처럼 명목금액 하나로만 정하면 10년 뒤 그 돈의 구매력이 지금과 같다고 착각하기 쉽습니다.</p>
+<p>그래서 장기 재무계획에서는 현재가치와 미래가치를 구분하고 예상 인플레이션을 함께 고려합니다. 실질수익률은 바로 이런 장기 구매력 비교의 언어입니다.</p>
+<p>1년 동안 투자자산이 1,000만원에서 1,050만원으로 늘면 명목수익률은 5%입니다. 같은 기간 물가가 4% 올랐다면 구매력 기준 수익은 약 1% 정도입니다.</p>
+<p>장기간 자산을 비교할 때 명목수익률만 보면 숫자가 크게 커져 보여도 실제 생활수준을 얼마나 높였는지 판단하기 어렵습니다. 퇴직자금, 교육자금처럼 미래 소비가 목적이라면 실질수익률이 더 중요한 질문이 됩니다.</p>
+
+<h3>세금과 수수료까지 포함하면 개인의 실제 수익은 다시 달라진다</h3>
+<p>실질수익률은 물가를 제거한 수익률이고, 세후수익률은 세금을 뺀 수익률입니다. 둘은 같은 개념이 아닙니다. 실제 개인의 구매력을 평가하려면 명목수익률, 세금·비용, 물가를 순서대로 구분해 볼 필요가 있습니다.</p>
+
+<h2>그렇다면 언제 명목을 보고 언제 실질을 봐야 할까</h2>
+<p>가장 쉬운 기준은 질문의 목적입니다. ‘실제로 지급하거나 계약하는 돈’이 궁금하면 명목을 먼저 보고, ‘시간이 지나도 같은 생활수준·생산량·구매력을 유지했는가’가 궁금하면 실질을 먼저 봅니다. 두 값을 섞으면 숫자는 맞아도 해석은 틀릴 수 있습니다.</p>
+<p>예를 들어 회사 매출이 8% 늘었다는 사실만으로 판매량이 8% 늘었다고 말할 수 없습니다. 판매가격이 6% 오르고 판매량이 2% 늘었을 수도 있기 때문입니다. 반대로 판매량이 줄었는데 가격이 크게 올라 명목매출은 증가할 수도 있습니다. 기업 실적에서도 ‘가격효과와 물량효과를 나누는 사고’가 명목·실질 구분과 같습니다.</p>
+<div class="compare"><table aria-label="명목값과 실질값을 선택하는 기준">
+<tr><th>질문</th><th>먼저 볼 값</th><th>이유</th></tr>
+<tr><td>이번 달 월급이 얼마 들어왔나</td><td>명목</td><td>실제 지급·계약 금액이기 때문</td></tr>
+<tr><td>생활수준이 작년보다 나아졌나</td><td>실질</td><td>물가에 따른 구매력 변화를 제거해야 하기 때문</td></tr>
+<tr><td>예금이 몇 % 이자를 주나</td><td>명목금리</td><td>금융상품에 표시된 계약금리</td></tr>
+<tr><td>저축의 구매력이 얼마나 늘까</td><td>실질금리</td><td>인플레이션 영향을 함께 봐야 하기 때문</td></tr>
+<tr><td>한 나라 경제규모가 얼마인가</td><td>명목 GDP</td><td>현재 가격 기준 금액규모가 필요</td></tr>
+<tr><td>경제가 실제로 얼마나 성장했나</td><td>실질 GDP</td><td>가격효과를 제거한 생산량 변화가 필요</td></tr>
+</table></div>
+
+<h3>계약과 부채는 명목값이 현실을 움직이는 경우가 많다</h3>
+<p>인플레이션이 높아져도 고정금리 대출의 원금 숫자는 그대로입니다. 소득이 물가와 함께 오르면 그 부채의 실질부담이 줄어들 수 있습니다. 반대로 디플레이션이나 소득감소가 나타나면 같은 1억원의 원금이 더 무겁게 느껴질 수 있습니다.</p>
+<p>다만 변동금리 대출은 금리가 함께 오를 수 있고, 임금이 물가만큼 오르지 않을 수도 있으므로 ‘인플레이션이면 채무자는 항상 이득’이라고 단정할 수는 없습니다. 명목계약과 실질부담을 따로 보는 것이 필요합니다.</p>
+<p>대출원금 1억원, 월세 80만원, 연봉 5,000만원은 명목화폐로 약정됩니다. 물가가 변해도 계약서의 숫자가 자동으로 바뀌는 것은 아닙니다. 그래서 채무의 실질부담은 물가와 소득이 어떻게 움직이느냐에 따라 달라질 수 있습니다.</p>
+
+<h3>성장·구매력·생활수준 비교에서는 실질값이 핵심이 된다</h3>
+<p>시간을 길게 잡을수록 실질화의 필요성은 커집니다. 10년 전 연봉 4,000만원과 지금 연봉 5,000만원을 그대로 비교하면 25% 늘어난 것처럼 보이지만, 그동안 물가가 크게 올랐다면 실제 구매력 증가는 훨씬 작을 수 있습니다. 장기간의 소득·자산·GDP를 비교할 때 기준연도와 물가지수를 확인해야 하는 이유입니다.</p>
+<p>반대로 같은 시점의 여러 사람이나 기업을 비교할 때는 명목금액 자체가 중요한 경우도 있습니다. 같은 해 같은 통화를 쓰는 상황이라면 가격수준 차이가 작으므로 현재 소득·매출·부채 규모를 직접 비교할 수 있습니다. 결국 ‘실질이 항상 우월하다’가 아니라 비교의 시간축과 목적이 무엇인지가 기준입니다.</p>
+<p>서로 다른 시점의 금액을 비교할 때 가격수준이 크게 달라졌다면 명목값만으로는 변화의 의미를 알기 어렵습니다. 월급, 저축, GDP가 모두 늘어도 물가효과를 제거하면 실제 증가폭이 훨씬 작거나 마이너스일 수 있습니다.</p>
+
+<h2>뉴스에서 ‘증가했다’는 숫자를 만나면 세 단계를 먼저 확인하자</h2>
+<p>경제기사의 숫자는 대부분 ‘얼마나 늘었는가’를 먼저 보여줍니다. 하지만 독자는 그 증가가 가격 때문인지 물량 때문인지, 현재 돈의 액수인지 구매력의 변화인지 한 번 더 확인해야 합니다. 특히 고물가 시기에는 명목증가율이 높게 나타나도 실질증가율은 낮거나 마이너스일 수 있습니다.</p>
+<div class="stack-visual" aria-label="명목과 실질 뉴스 읽기 3단계">
+  <div class="stack-layer"><strong>1단계 · 단위</strong><span>원·달러·% 중 무엇으로 표시됐는가</span></div>
+  <div class="stack-layer"><strong>2단계 · 가격기준</strong><span>명목인가, 물가효과를 제거한 실질인가</span></div>
+  <div class="stack-layer"><strong>3단계 · 물가지표</strong><span>CPI·GDP 디플레이터·예상인플레이션 중 무엇을 사용했는가</span></div>
+</div>
+<p>예를 들어 “GDP 6% 증가”라는 제목만 보면 큰 성장처럼 보이지만 명목 GDP인지 실질 GDP인지 확인해야 합니다. “예금금리 5%” 역시 물가가 4%라면 구매력 기준 수익은 훨씬 작습니다. “월급 3% 인상”도 같은 기간 소비자물가가 얼마나 올랐는지 함께 봐야 합니다.</p>
+
+<h3>‘명목 - 물가 = 실질’은 출발점이지 만능 공식이 아니다</h3>
+<p>특히 지수의 기준연도가 바뀌거나 통계작성 방식이 개편되면 실질값의 숫자 수준 자체보다 증감률과 추세를 읽는 편이 중요합니다. 실질 GDP의 금액을 현재 시장가격의 돈처럼 그대로 해석하기보다, 가격효과가 제거된 생산량 비교를 위한 통계적 측정치로 이해해야 합니다.</p>
+<p>또 어떤 물가지표를 썼는지에 따라 실질값의 의미도 달라집니다. 생활 구매력에는 CPI가 자연스럽지만, 생산·투자·수출을 포괄하는 GDP에는 더 넓은 가격체계가 필요합니다. 실질화는 ‘물가 하나를 빼는 기술’이 아니라 질문에 맞는 가격자(price measure)를 선택하는 과정입니다.</p>
+<p>월급과 금리의 빠른 해석에는 이 문장이 유용합니다. 하지만 GDP에는 CPI 대신 GDP 디플레이터와 실질 국민계정 체계가 쓰이고, 금리에서는 사전적·사후적 인플레이션 선택도 중요합니다.</p>
+<p>따라서 명목과 실질을 이해한다는 것은 단순한 뺄셈 공식을 외우는 것이 아니라 <strong>어떤 가격효과를 어떤 목적에서 제거했는지</strong> 확인하는 습관에 가깝습니다.</p>
+
+<h2>월급 309만원이라는 숫자를 다시 보면 ‘얼마’와 ‘얼마나 살 수 있나’가 갈린다</h2>
+<p>여기서 세전·세후의 차이도 따로 생각해야 합니다. 명목임금 309만원이 세전인지 실수령액인지에 따라 생활에 쓸 수 있는 돈은 달라집니다. 세금과 사회보험료 변화는 물가조정과는 다른 층의 문제입니다. 그래서 실제 가계 구매력을 보려면 ‘세전 명목임금 → 세후 실수령 → 물가조정 실질구매력’처럼 단계를 나누면 혼동이 줄어듭니다.</p>
+<p>기업이나 정부 통계에서도 같은 원칙이 적용됩니다. 명목소득은 회계와 세수, 부채상환 능력을 판단하는 데 필요하고, 실질소득은 시간이 지나며 경제적 후생과 구매력이 어떻게 변했는지 판단하는 데 도움을 줍니다. 하나의 숫자로 모든 목적을 해결하려 하기보다 용도에 맞는 층을 선택해야 합니다.</p>
+<p>처음의 장면으로 돌아가겠습니다. 작년 월급은 300만원, 올해 월급은 309만원입니다. 회사의 급여명세서에서 보면 분명 3% 인상입니다. 그러나 생활바구니가 4% 비싸졌다면 같은 가격기준으로 환산한 구매력은 약 297만원 수준입니다.</p>
+<p>명목은 숫자의 크기를 보여주고, 실질은 그 숫자가 가진 힘을 보여줍니다. 어느 하나가 더 진짜인 것이 아니라 질문이 다릅니다. 경제뉴스에서 월급·금리·GDP·투자수익률을 볼 때 이 두 층을 나누면 “숫자는 늘었는데 왜 형편은 나아지지 않았지?”라는 의문을 훨씬 정확하게 설명할 수 있습니다.</p>
+<p>다음 NAS-029에서는 이 구분을 국가 전체 생산으로 가져갑니다. **GDP는 무엇을 더하고, 무엇을 빼며, 왜 나라가 더 많이 만들었다고 해서 모두가 똑같이 잘살게 되는 것은 아닌지**를 살펴봅니다.</p>
+
+<section class="remark-linkmap">
+<div class="remark-linkmap__top">
+<h3>같이 읽으면 연결되는 글</h3>
+<div class="remark-linkmap__route"><a href="/world/remark/">Re:Mark</a><a href="/world/remark/national-economy/">나라경제</a></div>
+</div>
+<div class="remark-linkmap__related">
+<a href="/price-level"><b>물가</b><span>여러 가격을 하나의 지수로 묶는 바구니와 가중치 →</span></a>
+<a href="/inflation"><b>인플레이션</b><span>가격수준이 지속적으로 오를 때 구매력이 어떻게 달라지는가 →</span></a>
+</div>
+</section>
+
+<section class="sources">
+<h2>자료와 근거</h2>
+<p>한국은행 민원FAQ 「명목GDP와 실질GDP의 차이」 — 명목 GDP에는 물량과 가격 변동이 함께 반영되고 실질 GDP는 가격 변화분을 제거해 생산물량 변화를 보여준다는 설명을 확인했습니다.</p>
+<p>한국은행 경제교육 「명목금리와 실질금리」 — 명목금리는 화폐가치 변동을 고려하지 않은 표시금리이며, 실질금리는 물가상승을 고려한 금리라는 설명과 쉬운 근사식을 확인했습니다.</p>
+<p>한국은행 「국민소득이란 무엇인가요?」 및 국민계정 강좌 — 명목 GDP는 경제규모·경제구조 파악에, 실질 GDP는 경제성장과 생산량 변화 파악에 주로 이용된다는 구분을 확인했습니다.</p>
+<p>KOSIS 경제상황판 — 국내총생산을 명목·실질로 구분해 공표하며, GDP 디플레이터는 명목 GDP를 실질 GDP로 나눈 뒤 100을 곱한 포괄적 물가지표라는 설명을 확인했습니다.</p>
+</section>
+</div></main>
+
+<footer>© 2026 4th Season · Re:Mark 쉬운 경제 사전</footer>
+
+<script id="s4-stdict-search-js" src="/assets/common/stdict-search.js?v=20260927v1" defer></script>
+</body></html>
