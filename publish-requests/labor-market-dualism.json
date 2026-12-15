@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "REMARK-LMD-001",
+  "slug": "labor-market-dualism",
+  "parent_map": "world/remark/national-economy",
+  "cover": "assets/remark/labor-market-dualism-cover.webp",
+  "marker": "REMARK-LMD001-LABOR-MARKET-DUALISM-20261215",
+  "job_id": "REMARK-LMD001-PUBLIC15-20261215"
+}
